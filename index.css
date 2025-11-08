@@ -1,0 +1,24 @@
+h1{
+	font-family: 'Arial Narrow', Arial, sans-serif;
+	text-align: center;
+	color: blue;
+}
+
+footer {
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+    }
+
+.fa-sistrix, .fa-facebook, .fa-twitter, .fa-instagram, .fa-tiktok, .fa-youtube {
+        font-size: 25px;
+        color: white;
+        /*clockwise order*/
+        margin: 0 10px 0 10px;
+    }
+
+.fa-sistrix:hover, .fa-facebook:hover, .fa-twitter:hover, .fa-instagram:hover, .fa-tiktok:hover, .fa-youtube:hover {
+        color: gray;
+    }

@@ -1,0 +1,16 @@
+API - application programming interface
+	- software intermediary that allows two applications to talk to each other
+
+js promise - ito yung fetch, just a request but without an action, it is just a promise
+
+
+footer {
+        background-color: black;
+        display: flex; # FOR FLEXIBILITY OF DISPLAY
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+    }
+
+.fa-rainbow (dot means a class)
+margin(top, right, bottom, left)
